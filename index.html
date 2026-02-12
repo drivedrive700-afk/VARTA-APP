@@ -10,10 +10,10 @@
         .logo { width: 85px; margin-top: 5px; border-radius: 50%; border: 2px solid #ffcc00; }
         h3 { color: #ffcc00; margin: 15px 0; font-size: 1.1em; letter-spacing: 1px; }
         .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-        .btn {
-            background: #2c2c2c; padding: 12px 5px; border-radius: 12px;
-            text-decoration: none; color: white; border: 1px solid #444;
-            font-weight: 600; font-size: 0.85em; display: flex; flex-direction: column;
+        .btn { 
+            background: #2c2c2c; padding: 12px 5px; border-radius: 12px; 
+            text-decoration: none; color: white; border: 1px solid #444; 
+            font-weight: 600; font-size: 0.85em; display: flex; flex-direction: column; 
             align-items: center; justify-content: center; transition: 0.2s;
         }
         .btn:active { background: #3d3d3d; transform: scale(0.96); }
@@ -21,32 +21,38 @@
         .admin-section { grid-column: span 2; display: flex; gap: 8px; margin-top: 10px; }
         .btn-admin { flex: 1; padding: 10px; font-size: 0.8em; border-radius: 10px; text-decoration: none; font-weight: bold; }
         .viber { background: #7360f2; color: white; border: none; }
-        .whatsapp { background: #25d366; color: white; border: none; }
+        .whatsapp { background: #25d366; color: black; border: none; }
+        .footer { margin-top: 20px; color: #555; font-size: 0.75em; }
     </style>
 </head>
 <body>
-    <img src="https://varta1.com.ua/images/logo.png" class="logo" alt="VARTA1">
+    <img src="https://varta1.com.ua/themes/varta/assets/images/logo.png" class="logo">
     <h3>СЕРВІСИ VARTA1</h3>
-
+    
     <div class="grid">
-        <a href="https://t.me/Varta1_Zatory_bot" class="btn"><i>🚗</i>Затори</a>
-        <a href="https://t.me/varta1bot" class="btn"><i>⚡</i>Оперативно</a>
-        <a href="https://t.me/Varta1_Poshuk_bot" class="btn"><i>🔍</i>Пошук</a>
-        <a href="https://t.me/Varta1_Patrul_bot" class="btn"><i>🚓</i>Патруль</a>
-        <a href="https://t.me/Varta1_Dopomoga_bot" class="btn"><i>🤝</i>Допомога</a>
-        <a href="https://t.me/Varta1_Zgoda_bot" class="btn"><i>✅</i>Згода</a>
-        <a href="https://t.me/Varta1_Info_bot" class="btn"><i>ℹ️</i>Інфо</a>
-        <a href="https://t.me/Varta1_News_bot" class="btn"><i>📰</i>Новини</a>
-        
+        <a href="https://t.me/ZatorVarta_bot" class="btn"><i>🚧</i>Затори</a>
+        <a href="https://t.me/HelpDriveLviv_bot" class="btn"><i>🆘</i>Допомога водію</a>
+        <a href="https://t.me/ProblemyLviv_bot" class="btn"><i>🏙️</i>Проблема міста</a>
+        <a href="https://t.me/Povidomyty_bot" class="btn"><i>🕵️</i>Анонімно</a>
+        <a href="https://t.me/VARTA911_bot" class="btn"><i>🔎</i>Varta 911</a>
+        <a href="https://t.me/zagubleno911" class="btn"><i>📦</i>Загублено</a>
+        <a href="https://t.me/pets_lviv" class="btn"><i>🐾</i>Тварини</a>
+        <a href="https://t.me/people_advise_Lviv_varta1" class="btn"><i>💬</i>Чат/Поради</a>
+        <a href="https://t.me/varta1" class="btn"><i>📰</i>Новини</a>
+        <a href="https://t.me/varta1_varta1" class="btn"><i>👤</i>Адмін TG</a>
+
         <div class="admin-section">
-            <a href="viber://chat?number=%2B380675757658" class="btn-admin viber">💜 Viber Адмін</a>
-            <a href="https://wa.me/380675757658" class="btn-admin whatsapp">💚 WhatsApp</a>
+            <a href="viber://chat?number=%2B380675757658" class="btn btn-admin viber">🟣 Viber</a>
+            <a href="https://wa.me/380675757658" class="btn btn-admin whatsapp">🟢 WhatsApp</a>
         </div>
     </div>
 
+    <div class="footer">varta1.com.ua • 2026</div>
+
     <script>
-        const tele = window.Telegram.WebApp;
-        tele.expand();
+        const tg = window.Telegram.WebApp;
+        tg.expand();
+        tg.ready();
     </script>
 </body>
 </html>
